@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Modul 11</title>
+        <style>
+            /* CSS Internal */
+            body {
+                background-color: #faf4e6;
+                font-family: sans-serif; 
+                margin: 20px;
+            }
+            ul { 
+                background-color: tomato; 
+                margin: 10px 5px 10px 5px; 
+                list-style-type: lower-alpha; 
+                list-style-position: inside; 
+            } 
+            ol { 
+                background-color: lightblue; 
+                list-style-type: lower-roman; 
+                padding: 5px 5px 15px 15px; 
+                list-style-position: inside; 
+            } 
+            h1 {  
+                text-align: center;  
+            }
+            /* Tambahan form-group */
+            .form-group { margin-bottom: 15px; }
+            .form-group label { display: block; font-weight: bold; }
+        </style>
+    </head>
+    <body>
+        <!-- Heading -->
+        <h1>Heading 1</h1>
+        <h2>Heading 2</h2>
+        <h6>Heading 6</h6>
+
+        <!-- Hyperlink -->
+        <a href="https://www.google.co.id" target="_blank">Visit Google</a>
+
+        <!-- Tabel -->
+        <table width="80%" height="50%" border="1" style="margin-top: 20px;">
+            <tr>
+                <th>Nama Lengkap</th>
+                <th>Kota Kelahiran</th>
+                <th>Age</th>
+            </tr>
+            <tr>
+                <td>Enggar</td>
+                <td>Bekasi</td>
+                <td>20</td>
+            </tr>
+        </table>
+
+        <!-- Gambar -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Pitstone-windmill.600px.jpg" width="40%" style="margin-top: 20px;"/>
+
+        <!-- Audio & Video -->
+        <br>
+        <audio controls style="margin-top: 20px;">
+            <!-- Link audio diisi agar tidak error -->
+            <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        </audio>
+
+        <br>
+        <video width="40%" controls style="margin-top: 20px;">
+            <!-- Link video dari asprak diganti ke link MP4 yang benar agar bisa diputar -->
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        </video>
+
+        <!-- Formulir -->
+        <h1 style="margin-top: 30px;">Formulir Pendaftaran Praktikan</h1> 
+        <form action="#" method="POST"> 
+            <div class="form-group"> 
+                <label for="nama_id">Nama:</label> 
+                <input type="text" name="nama_input" id="nama_id" placeholder="Input Nama" value="Praktikan" readonly> 
+            </div> 
+            <div class="form-group"> 
+                <label for="uname_id">Username:</label> 
+                <input type="text" name="uname_input" id="uname_id" placeholder="Input Username" value="Praktikum" disabled> 
+            </div> 
+            <div class="form-group"> 
+                <label for="password_id">Password:</label> 
+                <input type="password" name="password_input" id="password_id" placeholder="Input Password"> 
+            </div> 
+            <div class="form-group"> 
+                <label for="email_id">Email:</label> 
+                <input type="email" name="email_input" id="email_id" placeholder="Input Email"> 
+            </div> 
+            
+            <fieldset> 
+                <legend>Jenis Kelamin</legend> 
+                <div> 
+                    <input type="radio" name="jk_input" id="pria" value="Pria"> 
+                    <label for="pria">Pria</label> 
+                </div> 
+                <div> 
+                    <input type="radio" name="jk_input" id="wanita" value="Wanita"> 
+                    <label for="wanita">Wanita</label> 
+                </div> 
+            </fieldset> 
+            
+            <fieldset> 
+                <legend>Hobi</legend> 
+                <div> 
+                    <input type="checkbox" name="hobi_input" id="renang" value="Renang"> 
+                    <label for="renang">Renang</label> 
+                </div> 
+                <div> 
+                    <input type="checkbox" name="hobi_input" id="bersepeda" value="Bersepeda"> 
+                    <label for="bersepeda">Bersepeda</label> 
+                </div> 
+                <div> 
+                    <input type="checkbox" name="hobi_input" id="memancing" value="Memancing"> 
+                    <label for="memancing">Memancing</label> 
+                </div> 
+            </fieldset> 
+            
+            <div class="form-group"> 
+                <label for="jp_id">Jenjang Pendidikan:</label> 
+                <select name="jp_input" id="jp_id"> 
+                    <option value="" selected>------Pilih------</option> 
+                    <option value="D3">Tamat D3</option> 
+                    <option value="S1">Tamat S1</option> 
+                    <option value="S2">Tamat S2</option> 
+                    <option value="S3">Tamat S3</option> 
+                </select> 
+            </div> 
+            <div class="form-group"> 
+                <label for="kritik_saran">Kritik & Saran:</label> 
+                <textarea id="kritik_saran" name="kritik_saran" rows="5"></textarea> 
+            </div> 
+            <div class="form-actions"> 
+                <button type="button" class="btn-cancel">Cancel</button> 
+                <button type="submit" class="btn-submit">Submit</button> 
+            </div> 
+        </form>
+
+        <!-- List -->
+        <h3 style="margin-top: 30px;">List of Property</h3> 
+        <ol type="1"> 
+            <li>Indoor 
+                <ul type="circle"> 
+                    <li>Sofa</li> 
+                </ul> 
+                <ul type="disc"> 
+                    <li>Tanaman Hias</li> 
+                </ul> 
+                <ul type="square"> 
+                    <li>Lampu Baca</li> 
+                </ul> 
+                <ul type="none"> 
+                    <li>Rak Buku</li> 
+                </ul> 
+            </li> 
+            <li>Outdoor 
+                <ol type="A"> 
+                    <li>Payung Pantai</li> 
+                </ol> 
+                <ol type="a"> 
+                    <li>Ayunan</li> 
+                </ol>
+                <ol type="I"> 
+                    <li>Kursi Taman</li> 
+                </ol> 
+                <ol type="i"> 
+                    <li>Lampu Taman</li> 
+                </ol> 
+            </li> 
+        </ol>
+        
+        <!-- Memanggil file JS -->
+        <script src="script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,51 @@
+
+/* Style halaman */
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+/* Judul utama rata tengah */
+h1 {
+    text-align: center;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: lightblue;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Highlight model terbaik */
+#model-terbaik {
+    background-color: lightgreen;
+    font-weight: bold;
+}
+
+/* Kata terbaik */
+mark {
+    background-color: yellow;
+    font-style: italic;
+}
+
+/* Form */
+.form-container {
+    background-color: lightgray;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+input, select, button {
+    margin: 5px;
+    padding: 5px;
+}
